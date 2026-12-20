@@ -1,0 +1,8 @@
+{
+  "scope": "调用栈帧聚合器，统计各帧自命中（叶帧）与总命中次数并识别最热叶帧，拒绝无效帧 ID。",
+  "domain": "采样调用栈顶/次顶帧 ID 组合共 24 组栈帧聚合验证。",
+  "mutant": [
+    "        if leaf == target_frame { self_hits += 1; }",
+    "        if leaf >= 0 { self_hits += 1; }"
+  ]
+}
