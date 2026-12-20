@@ -1,6 +1,6 @@
 # k-perf-stack
 
-K1194 · 调用栈聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1194 · 调用栈聚合 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 调用栈帧聚合器，统计各帧自命中（叶帧）与总命中次数并识别最热叶帧，拒绝无效帧 ID。
 
@@ -11,7 +11,7 @@ K1194 · 调用栈聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_stack;`：
 
 ```sh
-k add kense-labs/k-perf-stack --version "^0.1.0"
+k add kense-labs/k-perf-stack --version "^0.1.1"
 k lock
 k audit
 ```
