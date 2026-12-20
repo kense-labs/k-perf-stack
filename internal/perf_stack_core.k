@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_stack_core;
 
 import std;
 
