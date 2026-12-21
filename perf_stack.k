@@ -10,13 +10,13 @@ struct FrameStats {
     inclusive_hits: i64  = 0,
 }
 
-fn stack_diagnostic(rc: i64) -> const u8[:] {
+inline fn stack_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty samples or invalid frame id";
 }
 
 // Each sample has (caller_frame, leaf_frame)
-fn aggregate_frames(callers: const i64[:], leaves: const i64[:], target_frame: i64) -> FrameStats {
+inline fn aggregate_frames(callers: const i64[:], leaves: const i64[:], target_frame: i64) -> FrameStats {
     if callers.len == 0 || callers.len != leaves.len || !perf_stack_core::frame_valid(target_frame) {
         return FrameStats { ok: false, rc: 1, .. };
     }
